@@ -1,0 +1,21 @@
+{
+  "name": "sde-architecture-deck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build --base /",
+    "export": "slidev export --format pdf --output sde-architecture-deck.pdf",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.0.0",
+    "@slidev/theme-default": "latest"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.49.0",
+    "wrangler": "^3.99.0"
+  }
+}
