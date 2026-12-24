@@ -5,11 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "slidev --open",
-    "build": "slidev build --base /",
+    "build": "slidev build --base / && rm -f dist/_redirects",
     "export": "slidev export --format pdf --output sde-architecture-deck.pdf"
   },
   "dependencies": {
-    "@slidev/cli": "^51.0.0",
+    "@slidev/cli": "^52.18.0",
     "@slidev/theme-default": "latest"
   },
   "devDependencies": {
