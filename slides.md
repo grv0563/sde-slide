@@ -530,7 +530,7 @@ title: Self-Driving Economy Architecture
   </div>
   <div v-click class="sde-card">
     <div class="font-mono text-xs text-[#B88A3E] mb-1">Phase 3 · 100K–1M+ MAU</div>
-    <div class="text-xs text-[#1B262A]">Hash-key <code>pk</code> sharding and multi-region Cloudflare Edge dispatch.</div>
+    <div class="text-xs text-[#1B262A]">Hash-key <code>pk</code> sharding and multi-region Edge dispatch.</div>
   </div>
 </div>
 
