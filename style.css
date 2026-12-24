@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --sde-alabaster: #FAF9F6;
+  --sde-teal: #0F3D4C;
+  --sde-teal-soft: #164E60;
+  --sde-gold: #B88A3E;
+  --sde-ink: #1B262A;
+  --sde-muted: #4E5D62;
+  --sde-border: #D4DCE0;
+  --sde-surface: #F2F0EA;
+}
+
+.slidev-layout {
+  background-color: var(--sde-alabaster);
+  color: var(--sde-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 2.2rem 3.1rem;
+  font-size: 0.9rem;
+  line-height: 1.48;
+}
+
+.slidev-layout h1 {
+  color: var(--sde-teal);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  font-size: 1.85rem;
+  line-height: 1.15;
+  margin-bottom: 0.35rem;
+}
+
+.slidev-layout h2 {
+  color: var(--sde-teal);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.4rem;
+}
+
+.font-serif-title {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-serif-accent {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace !important;
+}
+
+/* Bookend Dark Teal Slides */
+.slidev-layout.sde-bookend {
+  background-color: var(--sde-teal);
+  color: var(--sde-alabaster);
+}
+
+.slidev-layout.sde-bookend h1 {
+  color: var(--sde-alabaster);
+}
+
+/* Utility Tokens */
+.sde-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sde-gold);
+  margin-bottom: 0.3rem;
+}
+
+.sde-muted {
+  color: var(--sde-muted);
+}
+
+.sde-card {
+  background: #FFFFFF;
+  border: 1px solid var(--sde-border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.sde-card-dark {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(250, 249, 246, 0.16);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.sde-pillar-card {
+  background: #FFFFFF;
+  border: 1px solid var(--sde-border);
+  border-radius: 10px;
+  padding: 0.55rem 0.85rem;
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+
+.sde-pillar-card.active {
+  border: 1.5px solid var(--sde-teal);
+  box-shadow: 0 2px 10px rgba(15, 61, 76, 0.07);
+}
+
+.sde-phase-card {
+  background: #FFFFFF;
+  border: 1px solid var(--sde-border);
+  border-radius: 12px;
+  padding: 1.1rem 1.05rem;
+}
+
+.sde-phase-card.active {
+  border: 1.5px solid var(--sde-teal);
+  box-shadow: 0 3px 12px rgba(15, 61, 76, 0.08);
+}
+
+/* Trust Boundary Architecture Diagram */
+.sde-boundary {
+  border: 1.5px dashed #9EB1B7;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.sde-boundary-core {
+  border: 2.5px dashed var(--sde-teal);
+  border-radius: 12px;
+  padding: 0.6rem 0.72rem;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F8F9 100%);
+  box-shadow: 0 0 0 4px rgba(184, 138, 62, 0.14), 0 6px 18px rgba(15, 61, 76, 0.09);
+}
+
+.sde-arrow-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.56rem;
+  font-weight: 600;
+  color: var(--sde-teal);
+  background: #FAF9F6;
+  border: 1px solid var(--sde-gold);
+  border-radius: 999px;
+  padding: 0.1rem 0.42rem;
+  white-space: nowrap;
+}
+
+.sde-boundary-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sde-muted);
+}
+
+.sde-chip {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  padding: 0.14rem 0.45rem;
+  border: 1px solid var(--sde-border);
+  border-radius: 999px;
+  background: var(--sde-surface);
+  color: var(--sde-teal);
+}
+
+.sde-chip-dark {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: var(--sde-teal);
+  color: var(--sde-alabaster);
+}
+
+.sde-pill {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--sde-border);
+  border-radius: 4px;
+  background: var(--sde-surface);
+  color: var(--sde-teal);
+}
+
+.sde-stat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--sde-gold);
+  line-height: 1.1;
+}
+
+.sde-stat-label {
+  font-size: 0.72rem;
+  color: rgba(250, 249, 246, 0.72);
+  margin-top: 0.25rem;
+}
+
+/* Clean Editorial Tables */
+.slidev-layout table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.74rem;
+}
+
+.slidev-layout th {
+  text-align: left;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--sde-muted);
+  border-bottom: 1.5px solid var(--sde-teal);
+  padding: 0.35rem 0.48rem;
+}
+
+.slidev-layout td {
+  border-bottom: 1px solid var(--sde-border);
+  padding: 0.32rem 0.48rem;
+  vertical-align: top;
+}
+
+/* Persistent Minimal Footer */
+.sde-footer {
+  position: absolute;
+  bottom: 0.95rem;
+  left: 3.1rem;
+  right: 3.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--sde-border);
+  padding-top: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.63rem;
+  color: var(--sde-muted);
+}
+
+.sde-bookend .sde-footer {
+  border-top-color: rgba(250, 249, 246, 0.18);
+  color: rgba(250, 249, 246, 0.65);
+}
+
+/* Mermaid Centering & Crisp Sizing */
+.mermaid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Permanently suppress Slidev's floating Goto autocomplete list */
+#slide-goto,
+.autocomplete-list,
+[id*="goto"] .autocomplete-list {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
